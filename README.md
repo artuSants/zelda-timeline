@@ -4,9 +4,11 @@ Linha cronológica interativa dos jogos principais de **The Legend of Zelda**, c
 
 ## Como usar
 
-Abra o `index.html` em qualquer navegador ou acesse a versão publicada pelo GitHub Pages.
+Acesse a versão publicada pelo GitHub Pages ou abra o `index.html` em qualquer navegador.
 
-O projeto é uma página estática e autossuficiente: HTML, CSS, JavaScript e imagens estão incorporados em um único arquivo, sem etapa de build e sem dependências para instalar.
+A versão publicada também é um **PWA instalável**: no Chrome ou Edge, use a opção de instalar o aplicativo para criar um atalho no computador ou celular. Depois da primeira abertura, o aplicativo funciona offline e recebe automaticamente as novas versões publicadas no GitHub Pages.
+
+O projeto é uma página estática, sem etapa de build e sem dependências para instalar. As imagens estão incorporadas ao `index.html`; o manifesto e o service worker do PWA ficam em arquivos separados.
 
 ## Conteúdo
 
