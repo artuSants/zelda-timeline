@@ -4,7 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:," />
+<meta name="theme-color" content="#0c1611" />
+<meta name="description" content="Linha cronológica interativa dos jogos principais de The Legend of Zelda." />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
 <title>Linha Cronológica de Zelda</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -421,6 +424,15 @@ document.getElementById("view-story").addEventListener("click", function(){ setV
 document.getElementById("view-release").addEventListener("click", function(){ setView("release"); });
 
 render();
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("service-worker.js").then(function (registration) {
+      registration.update();
+    }).catch(function () {});
+  });
+}
 </script>
 </body>
 </html>

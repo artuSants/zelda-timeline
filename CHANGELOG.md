@@ -2,6 +2,14 @@
 
 Todas as mudanças relevantes deste projeto serão registradas neste arquivo.
 
+## [1.1.0] - 2026-12-22
+
+### Adicionado
+
+- Suporte a PWA instalável pelo Chrome ou Edge.
+- Funcionamento offline depois da primeira abertura.
+- Atualização automática a partir das novas versões publicadas no GitHub Pages.
+
 ## [1.0.0] - 2026-12-22
 
 ### Adicionado
