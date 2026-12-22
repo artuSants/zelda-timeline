@@ -2,6 +2,14 @@
 
 Todas as mudanças relevantes deste projeto serão registradas neste arquivo.
 
+## [1.3.0] - 2026-12-22
+
+### Alterado
+
+- Paleta marrom e dourado da Sheikah Slate de Breath of the Wild: pedra marrom-escura, dourado envelhecido, brilho laranja e ciano só como acento; no modo claro, pergaminho/areia com tinta marrom.
+- Ícone, cor do tema do PWA e cache do service worker atualizados para a nova paleta (v1.3.0).
+- Descrições dos jogos revisadas para remover spoilers de desfecho, mantendo só a premissa de cada um.
+
 ## [1.2.0] - 2026-12-22
 
 ### Alterado

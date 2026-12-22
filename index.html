@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="theme-color" content="#0b2530" />
+<meta name="theme-color" content="#241a12" />
 <meta name="description" content="Linha cronológica interativa dos jogos principais de The Legend of Zelda." />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="icon" href="icon.svg" type="image/svg+xml" />
@@ -14,19 +14,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#e8f0e9; --bg2:#cfe4e2; --card:#f7f3e3; --card2:#eef0dc;
-    --ink:#17323b; --muted:#4d6a6e; --line:#b9d2cc;
-    --gold:#b07d1e; --gold-soft:#f0dfae;
-    --trunk:#1f7a6d; --down:#b04a3a; --child:#6a5aa8; --adult:#1b7fa8; --final:#b07d1e;
-    --shadow:0 10px 30px rgba(11,45,56,.16);
+    --bg:#efe3cb; --bg2:#e2d0ac; --card:#f8efdb; --card2:#f0e2c4;
+    --ink:#3a2a1c; --muted:#77644d; --line:#d3bc8f;
+    --gold:#a97b2f; --gold-soft:#ecd9a8;
+    --trunk:#8a5a2b; --down:#b5502e; --child:#6f5b8f; --adult:#1f8fb8; --final:#a97b2f;
+    --shadow:0 10px 30px rgba(58,38,18,.18);
     --radius:18px;
   }
   @media (prefers-color-scheme: dark){
     :root{
-      --bg:#0b2530; --bg2:#0e303d; --card:#12313d; --card2:#173c49;
-      --ink:#e8f6f2; --muted:#a8c8c4; --line:#26505c;
-      --gold:#e8c15a; --gold-soft:#3d3419;
-      --trunk:#3fd9c0; --down:#ef9a7d; --child:#b8a8ec; --adult:#5fc7e8; --final:#e8c15a;
+      --bg:#241a12; --bg2:#2e2116; --card:#3a2c1e; --card2:#463625;
+      --ink:#f3e7cf; --muted:#c9b18c; --line:#5d4630;
+      --gold:#d9a94f; --gold-soft:#4a3820;
+      --trunk:#c99a52; --down:#ff8a3d; --child:#b8a8ec; --adult:#35c4f0; --final:#e8c15a;
       --shadow:0 10px 30px rgba(0,0,0,.5);
     }
   }
@@ -34,7 +34,7 @@
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
   body{
-    margin:0; background:linear-gradient(180deg,var(--bg2),var(--bg) 420px),radial-gradient(900px 420px at 85% -80px,rgba(63,217,192,.18),transparent 60%);
+    margin:0; background:linear-gradient(180deg,var(--bg2),var(--bg) 420px),radial-gradient(900px 420px at 85% -80px,rgba(255,138,61,.16),transparent 60%);
     color:var(--ink); font-family:"Alegreya Sans",system-ui,sans-serif; font-size:17px; line-height:1.5;
     padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
   }
@@ -45,10 +45,10 @@
   /* ---------- Hero ---------- */
   .hero{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);isolation:isolate}
   .hero img{width:100%;height:min(52vh,480px);min-height:340px;object-fit:cover;display:block}
-  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,42,.05) 30%,rgba(6,32,42,.82) 88%);z-index:1}
-  .hero-text{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 28px 24px;color:#f2fbf6}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,24,14,.05) 30%,rgba(36,24,14,.85) 88%);z-index:1}
+  .hero-text{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 28px 24px;color:#f8efdb}
   .hero-text h1{font-family:Cinzel,serif;font-size:clamp(30px,5.4vw,54px);line-height:1.08;margin:0 0 8px;letter-spacing:.01em;text-shadow:0 2px 18px rgba(0,0,0,.5)}
-  .hero-text p{margin:0;max-width:760px;font-size:clamp(16px,2.2vw,19px);color:#d7efe6}
+  .hero-text p{margin:0;max-width:760px;font-size:clamp(16px,2.2vw,19px);color:#ecd9a8}
 
   /* ---------- Controls ---------- */
   .controls{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);padding:14px 0 10px;margin-top:22px}
@@ -56,15 +56,15 @@
   .chips{display:flex;flex-wrap:wrap;gap:8px}
   .chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 15px;font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:8px;transition:border-color .15s,background .15s}
   .chip .dot{width:10px;height:10px;border-radius:50%;flex:none}
-  .chip[aria-pressed="true"]{background:var(--trunk);color:#06222b;border-color:var(--trunk);box-shadow:0 0 0 3px color-mix(in srgb,var(--trunk) 25%,transparent)}
+  .chip[aria-pressed="true"]{background:var(--trunk);color:#fff7e6;border-color:var(--trunk);box-shadow:0 0 0 3px color-mix(in srgb,var(--trunk) 25%,transparent)}
   .search{margin-left:auto;position:relative}
   .search input{height:42px;outline:none;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);padding:0 16px 0 38px;width:230px;max-width:100%}
   .search input:focus{border-color:var(--trunk);box-shadow:0 0 0 3px color-mix(in srgb,var(--trunk) 28%,transparent)}
   .search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.55}
   .view-toggle{display:flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
   .view-toggle button{border:0;background:transparent;color:var(--muted);padding:8px 16px;font-weight:800;font-size:15px}
-  .view-toggle button[aria-pressed="true"]{background:var(--trunk);color:#06222b}
-  @media (prefers-color-scheme: dark){ .view-toggle button[aria-pressed="true"]{color:#06222b} .game:hover{box-shadow:0 0 0 1px var(--rail,var(--trunk)),0 0 22px color-mix(in srgb,var(--rail,var(--trunk)) 35%,transparent)} }
+  .view-toggle button[aria-pressed="true"]{background:var(--trunk);color:#fff7e6}
+  @media (prefers-color-scheme: dark){ .view-toggle button[aria-pressed="true"]{color:#fff7e6} .game:hover{box-shadow:0 0 0 1px var(--rail,var(--trunk)),0 0 22px color-mix(in srgb,var(--rail,var(--trunk)) 35%,transparent)} }
   .count{color:var(--muted);font-size:14.5px;margin:8px 2px 0}
 
   /* ---------- Sections / timeline ---------- */
@@ -233,7 +233,7 @@ var BRANCHES = {
 var GAMES = [
   {branch:"trunk", pos:"1", title:"Skyward Sword", year:2011, sort:201111, platform:"Wii",
    summary:"Link sai da ilha flutuante de Skyloft para resgatar Zelda na superfície, onde um mal antigo desperta.",
-   why:"É o primeiro de todos: mostra a origem da Master Sword e o início do ciclo de reencarnação de Link, Zelda e da maldição de Demise."},
+   why:"É o primeiro de todos: mostra a origem da Master Sword e o início da lenda de Link e Zelda."},
   {branch:"trunk", pos:"2", title:"The Minish Cap", year:2004, sort:200411, platform:"Game Boy Advance",
    summary:"Link encolhe até o tamanho de um inseto com a ajuda do chapéu falante Ezlo para enfrentar Vaati.",
    why:"Conta a origem da Four Sword e de Vaati, muito antes de Ocarina of Time."},
@@ -252,7 +252,7 @@ var GAMES = [
    why:"É o mesmo Link de A Link to the Past, em viagem depois de salvar Hyrule."},
   {branch:"down", pos:"A3", title:"Oracle of Seasons", year:2001, sort:200102, platform:"Game Boy Color",
    summary:"Em Holodrum, Link usa o Cetro das Estações para resgatar Din, o Oráculo das Estações, do general Onox.",
-   why:"Parte da dupla Oracle: a Triforce envia Link a outras terras para impedir a ressurreição de Ganon."},
+   why:"Parte da dupla Oracle: a Triforce envia Link a outras terras para enfrentar uma ameaça antiga."},
   {branch:"down", pos:"A4", title:"Oracle of Ages", year:2001, sort:200103, platform:"Game Boy Color",
    summary:"Em Labrynna, Link viaja entre passado e presente com a Harpa das Eras para salvar Nayru de Veran.",
    why:"A outra metade da dupla Oracle — os dois se conectam por senha e podem ser jogados em qualquer ordem."},
@@ -277,10 +277,10 @@ var GAMES = [
    why:"É o Link criança de Ocarina of Time, logo depois de voltar ao passado e denunciar Ganondorf."},
   {branch:"child", pos:"B2", title:"Twilight Princess", year:2006, sort:200611, platform:"Wii / GameCube",
    summary:"Um novo Link, transformado em lobo, enfrenta a invasão do Reino do Crepúsculo ao lado de Midna.",
-   why:"Gerações depois: Ganondorf, executado após a denúncia do Link criança, retorna do exílio no Crepúsculo."},
+   why:"Gerações depois da denúncia do Link criança, com consequências antigas voltando pelo Reino do Crepúsculo."},
   {branch:"child", pos:"B3", title:"Four Swords Adventures", year:2004, sort:200403, platform:"GameCube",
-   summary:"Quatro Links cooperam (ou competem) para deter Vaati e um novo Ganondorf renascido.",
-   why:"Fecha o ramo da criança: Vaati escapa da Four Sword e um novo Ganondorf surge entre os Gerudo."},
+   summary:"Quatro Links cooperam (ou competem) para deter Vaati e uma ameaça renascida.",
+   why:"Fecha o ramo da criança, após a fuga de Vaati da Four Sword."},
 
   {branch:"adult", pos:"C1", title:"The Wind Waker", year:2002, sort:200212.5, platform:"GameCube",
    summary:"Num oceano sem fim, Link navega com o barco falante Rei dos Leões Vermelhos para resgatar a irmã e enfrentar Ganondorf.",
