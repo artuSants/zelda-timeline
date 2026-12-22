@@ -2,6 +2,13 @@
 
 Todas as mudanças relevantes deste projeto serão registradas neste arquivo.
 
+## [1.2.0] - 2026-12-22
+
+### Alterado
+
+- Tema de cores inspirado em The Legend of Zelda: Breath of the Wild: ardósia Sheikah azul-petróleo, brilho ciano antigo, dourado e tons de céu/pergaminho nos modos claro e escuro.
+- Ícone, cor do tema do PWA e cache do service worker atualizados para a nova paleta (v1.2.0).
+
 ## [1.1.0] - 2026-12-22
 
 ### Adicionado
